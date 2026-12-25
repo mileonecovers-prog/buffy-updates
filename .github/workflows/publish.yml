@@ -1,0 +1,82 @@
+name: Publish BUFFY update asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version without the v prefix, for example 1.2.1"
+        required: true
+      tag:
+        description: "Release tag, for example v1.2.1"
+        required: true
+      sha256:
+        description: "SHA-256 of the installer (64 lowercase hex characters)"
+        required: true
+      size:
+        description: "Exact installer size in bytes"
+        required: true
+      parts:
+        description: "Space separated tmpfiles.org page URLs of the base64 installer parts, in order"
+        required: true
+      notes:
+        description: "Release notes (plain text)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild and verify the installer from the staged parts
+        shell: bash
+        env:
+          PARTS: ${{ inputs.parts }}
+          VERSION: ${{ inputs.version }}
+          SHA256: ${{ inputs.sha256 }}
+          SIZE: ${{ inputs.size }}
+        run: |
+          set -euo pipefail
+          mkdir -p stage
+          i=0
+          for url in $PARTS; do
+            i=$((i+1))
+            echo "Fetching part $i"
+            curl -fsSL --retry 5 --retry-delay 3 -o "stage/page$i.html" "$url"
+            direct=$(grep -oE 'https://tmpfiles\.org/dl/[^"]+' "stage/page$i.html" | head -n 1 || true)
+            if [ -z "$direct" ]; then
+              direct="$url"
+            fi
+            curl -fsSL --retry 5 --retry-delay 3 -o "stage/part$i.b64" "$direct"
+          done
+          cat stage/part*.b64 > stage/installer.b64
+          base64 -d stage/installer.b64 > "stage/BUFFY-Setup-$VERSION.exe"
+          actual=$(stat -c %s "stage/BUFFY-Setup-$VERSION.exe")
+          echo "Installer size: $actual bytes"
+          if [ "$actual" != "$SIZE" ]; then
+            echo "Size mismatch: expected $SIZE"
+            exit 1
+          fi
+          echo "$SHA256  stage/BUFFY-Setup-$VERSION.exe" | sha256sum -c -
+
+      - name: Create or update the release and upload the installer
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ inputs.version }}
+          TAG: ${{ inputs.tag }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "BUFFY $VERSION" --notes "$NOTES" --latest
+          fi
+          gh release upload "$TAG" "stage/BUFFY-Setup-$VERSION.exe" --clobber
+          echo "--- release assets ---"
+          gh release view "$TAG" --json url,isDraft,assets --jq '.url, (.assets[] | "\(.name) \(.size) bytes")'
