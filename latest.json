@@ -1,0 +1,8 @@
+{
+  "version": "1.2.1",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.1/BUFFY-Setup-1.2.1.exe",
+  "sha256": "0b43521584f9c8e5c0abaf38c75400158a56e24ab018867b90e8cddba738a761",
+  "sizeBytes": 71127463,
+  "notes": "Maintenance update delivered by BUFFY's built-in updater. Keeps your settings, memory, reports and AI model on this PC.",
+  "publishedAt": "2026-12-25T18:22:00Z"
+}
