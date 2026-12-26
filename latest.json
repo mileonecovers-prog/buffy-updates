@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.9/BUFFY-Setup-1.2.9.exe",
-  "sha256": "444c8a0988a92d714c4236203372490b13d3be0a4891a9a90596d7d619159bda",
-  "sizeBytes": 71153206,
-  "notes": "BUFFY opens again on screen after an update.\n\nAfter an update, BUFFY started the new copy hidden in the tray, so it looked like BUFFY closed and never came back on. The installer now opens BUFFY again with its window. BUFFY also stays open while the installer starts and shows a clear message if the installer stops without installing.\n\nThe Start with Windows entry still starts BUFFY in the tray. Your settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T19:23:00Z"
+  "version": "1.2.10",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.10/BUFFY-Setup-1.2.10.exe",
+  "sha256": "963e6cb97a2af5d1d75258454b6b3bb9786fece8131d373fb0ec0930a30b448b",
+  "sizeBytes": 71165176,
+  "notes": "BUFFY 1.2.10: AI can now read the page or window you were on before BUFFY (screen reading; on in Settings > Permissions). New deep navy dashboard from the Instagram reel: greeting, white buttons, flat cards, CPU / memory / websites key-number cards and a live load chart. Local AI only.",
+  "publishedAt": "2026-12-26T20:39:00Z"
 }
