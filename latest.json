@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.5/BUFFY-Setup-1.2.5.exe",
-  "sha256": "e4817b45b35c35084659c9a5722987724508ea7f2199f6bdf96438ef8dd3cc6d",
-  "sizeBytes": 71155873,
-  "notes": "Voice section improvements: pick any voice installed in Windows, test it, set speed and volume, and add free Microsoft voices from Windows Settings. Refresh list tells you when Windows added no usable voice (Windows 11 sometimes adds only natural voices BUFFY cannot use), a saved voice removed from Windows is reported, and Save voice waits while BUFFY is busy.\nYour settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T03:23:00Z"
+  "version": "1.2.6",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.6/BUFFY-Setup-1.2.6.exe",
+  "sha256": "aacfb8d5e9c516a8cadbb32f1613f3f52649be9d43e5eac3a879b0275c46f089",
+  "sizeBytes": 71151944,
+  "notes": "Cleaner, calmer dashboard. The animated orb is gone: it repainted 25 times a second, which made slower PCs lag, and its big card took a lot of space. The top of the Dashboard now has a compact status strip with the state word (IDLE, LISTENING, THINKING, SPEAKING), a hint line, the microphone level meter and a flat round mic button. The look is flat and calm: dark slate surfaces, thin borders, one steel-blue accent, no glowing borders or gradient buttons, and the live load chart fills the system card height.\nYour settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T03:57:00Z"
 }
