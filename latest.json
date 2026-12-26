@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.3/BUFFY-Setup-1.2.3.exe",
-  "sha256": "e7c54bb6c7f39ef996d795abd66ec6b83fb6018011b3301bf5bdd7ff290e151b",
-  "sizeBytes": 71147989,
-  "notes": "Work chats: connect your Freebuff and other chats so BUFFY knows what you have been working on. Pasted chats without a title never replace an earlier chat, chats with the same title in one export stay separate, and big exports report skipped chats.\nBUFFY uses only its built-in local AI engine and never suggests other AI apps or services.\nYour settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T02:30:00Z"
+  "version": "1.2.4",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.4/BUFFY-Setup-1.2.4.exe",
+  "sha256": "0e361b4459abeb51ee02184c34a9bd83018a74b8ba8b90a9a8cd68507911c096",
+  "sizeBytes": 71154616,
+  "notes": "Voice section: pick any voice installed in Windows, test it, set speed and volume, and add free Microsoft voices from Windows Settings. Wake phrase, listen time and Voice check moved to the Voice section.\nYour settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T02:58:00Z"
 }
