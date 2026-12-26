@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.7/BUFFY-Setup-1.2.7.exe",
-  "sha256": "b833c53d78ad1504585fe44dc4051aaab8bc13d98c090f453205d7c52cec8de2",
-  "sizeBytes": 71152023,
-  "notes": "Paint clean-up for the flat look. The last old navy leftovers are gone: selected rows in lists, dropdown menus, the activity tally box and offline website cards now use the calm slate palette, and the small glowing dots on the Dashboard activity feed and website list are plain dots. Button hover and danger colours come from one palette. The animated orb stays gone, and the status strip and flat design from 1.2.6 are unchanged.\nYour settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T04:27:00Z"
+  "version": "1.2.8",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.8/BUFFY-Setup-1.2.8.exe",
+  "sha256": "7b70c9c864dd432002ee2e47f9388f6ead1e9f7462d7040525a111ccbd6e82c6",
+  "sizeBytes": 71152339,
+  "notes": "Fixes the in-app Update now button.\n\nThe Windows installer stopped BUFFY with a command that also stopped the installer itself when BUFFY started it for an in-app update. BUFFY closed and the update did not install. The installer now stops only BUFFY.exe; the local AI engine still stops with BUFFY.\n\nNo look or feature changes. Your settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T17:52:00Z"
 }
