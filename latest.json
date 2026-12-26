@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.2/BUFFY-Setup-1.2.2.exe",
-  "sha256": "52e3f74670649df7f4b0f1f79a61c2134bc368ea84d1df9f932f1b29edc01f01",
-  "sizeBytes": 71146299,
-  "notes": "Work chats: connect your Freebuff and other chats so BUFFY knows what you have been working on.\nBUFFY now uses only its built-in local AI engine and never suggests other AI apps or services.\nYour settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T02:00:00Z"
+  "version": "1.2.3",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.3/BUFFY-Setup-1.2.3.exe",
+  "sha256": "e7c54bb6c7f39ef996d795abd66ec6b83fb6018011b3301bf5bdd7ff290e151b",
+  "sizeBytes": 71147989,
+  "notes": "Work chats: connect your Freebuff and other chats so BUFFY knows what you have been working on. Pasted chats without a title never replace an earlier chat, chats with the same title in one export stay separate, and big exports report skipped chats.\nBUFFY uses only its built-in local AI engine and never suggests other AI apps or services.\nYour settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T02:30:00Z"
 }
