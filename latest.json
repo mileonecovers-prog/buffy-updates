@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.8/BUFFY-Setup-1.2.8.exe",
-  "sha256": "7b70c9c864dd432002ee2e47f9388f6ead1e9f7462d7040525a111ccbd6e82c6",
-  "sizeBytes": 71152339,
-  "notes": "Fixes the in-app Update now button.\n\nThe Windows installer stopped BUFFY with a command that also stopped the installer itself when BUFFY started it for an in-app update. BUFFY closed and the update did not install. The installer now stops only BUFFY.exe; the local AI engine still stops with BUFFY.\n\nNo look or feature changes. Your settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T17:52:00Z"
+  "version": "1.2.9",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.9/BUFFY-Setup-1.2.9.exe",
+  "sha256": "444c8a0988a92d714c4236203372490b13d3be0a4891a9a90596d7d619159bda",
+  "sizeBytes": 71153206,
+  "notes": "BUFFY opens again on screen after an update.\n\nAfter an update, BUFFY started the new copy hidden in the tray, so it looked like BUFFY closed and never came back on. The installer now opens BUFFY again with its window. BUFFY also stays open while the installer starts and shows a clear message if the installer stops without installing.\n\nThe Start with Windows entry still starts BUFFY in the tray. Your settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T19:23:00Z"
 }
