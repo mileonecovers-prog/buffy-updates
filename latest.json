@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.4/BUFFY-Setup-1.2.4.exe",
-  "sha256": "0e361b4459abeb51ee02184c34a9bd83018a74b8ba8b90a9a8cd68507911c096",
-  "sizeBytes": 71154616,
-  "notes": "Voice section: pick any voice installed in Windows, test it, set speed and volume, and add free Microsoft voices from Windows Settings. Wake phrase, listen time and Voice check moved to the Voice section.\nYour settings, memory, connected chats and AI model stay on this PC.",
-  "publishedAt": "2026-12-26T02:58:00Z"
+  "version": "1.2.5",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.5/BUFFY-Setup-1.2.5.exe",
+  "sha256": "e4817b45b35c35084659c9a5722987724508ea7f2199f6bdf96438ef8dd3cc6d",
+  "sizeBytes": 71155873,
+  "notes": "Voice section improvements: pick any voice installed in Windows, test it, set speed and volume, and add free Microsoft voices from Windows Settings. Refresh list tells you when Windows added no usable voice (Windows 11 sometimes adds only natural voices BUFFY cannot use), a saved voice removed from Windows is reported, and Save voice waits while BUFFY is busy.\nYour settings, memory, connected chats and AI model stay on this PC.",
+  "publishedAt": "2026-12-26T03:23:00Z"
 }
