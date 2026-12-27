@@ -1,8 +1,8 @@
 {
-  "version": "1.2.11",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.11/BUFFY-Setup-1.2.11.exe",
-  "sha256": "1f63b4066b0e1ad00ba6f82e8e6f8259b7c772629982dd63a21d58d0e91f2aa3",
-  "sizeBytes": 71165482,
-  "notes": "BUFFY 1.2.11: AI can read the page or window you were on before BUFFY (screen reading; on in Settings > Permissions). New deep navy dashboard from the Instagram reel: greeting, white buttons, flat cards, CPU / memory / websites key-number cards and a live load chart. The white + New chat button now clears the conversation and starts a fresh chat. Local AI only.",
-  "publishedAt": "2026-12-26T21:07:00Z"
+  "version": "1.2.12",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.12/BUFFY-Setup-1.2.12.exe",
+  "sha256": "d5a7325d6094efcd0b01bb2ca019da800f670cb5ab40f4ef34e1aa5a551f8d39",
+  "sizeBytes": 71177860,
+  "notes": "BUFFY 1.2.12: optional Freebuff cloud AI. Open Settings > CLOUD AI · FREEBUFF (OPTIONAL), turn on 'Use Freebuff cloud AI instead of the local model', choose the Freebuff API (free, ad-funded), the Freebuff Developer API (prepaid credits) or another OpenAI-compatible address, paste your own API key, press Refresh models, pick a model and save. Cloud models can use all 17 BUFFY tools, read the page you are on and look at images. The key is stored encrypted on this PC. Local AI stays the default and works offline. BUFFY cannot use your Freebuff app login, free in-app hours or someone else's tokens.",
+  "publishedAt": "2026-12-27T04:35:00Z"
 }
