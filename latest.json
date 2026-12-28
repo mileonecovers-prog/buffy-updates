@@ -1,8 +1,8 @@
 {
-  "version": "1.2.13",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.13/BUFFY-Setup-1.2.13.exe",
-  "sha256": "1ca83c10a60a4213d6b8c377a8442b543f1e012fadbfad725b1e0cba6c18c04a",
-  "sizeBytes": 71178832,
-  "notes": "BUFFY 1.2.13: cloud AI mode fixes. The header now shows CLOUD · <model> in amber while cloud AI is on instead of LOCAL · PRIVATE. Test local AI and Download model no longer start the local engine while cloud AI is on; they show a clear message about cloud mode. The cloud card note now says that chat messages, tool results, read_screen text and screenshots go to the cloud service when cloud AI is on. Cloud calls refuse redirects, reply-body timeouts get the same clear message, and the Windows DPAPI test now covers the cloud API key. Core tests: 290.",
-  "publishedAt": "2026-12-27T05:07:00Z"
+  "version": "1.2.14",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.14/BUFFY-Setup-1.2.14.exe",
+  "sha256": "963d1ea9eafdb26a233334cf6d50bfd63e24a32293b0e01e2a573a09a5f3e37f",
+  "sizeBytes": 71202966,
+  "notes": "BUFFY 1.2.14: PC tools and what we are doing now. 12 new tools: get_pc_status, list_windows, list_installed_apps, focus_window, close_window, read_clipboard, write_clipboard, search_in_files, create_folder, copy_file, move_file and save_screenshot (29 tools in all). BUFFY remembers the titles of windows you had in front recently while screen reading is on and can list open windows. open_app opens Start menu apps too. The built-in work log updates itself in place. If the small local model only promises an action, BUFFY reminds it to call the tool. Core tests: 306; Windows tests: 10.",
+  "publishedAt": "2026-12-28T17:29:55Z"
 }
