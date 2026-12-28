@@ -1,8 +1,8 @@
 {
-  "version": "1.2.15",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.15/BUFFY-Setup-1.2.15.exe",
-  "sha256": "a1db426a95d44283656d6b17c2adf196c479a62dc97a6f1b2c009207967c0cf4",
-  "sizeBytes": 77642234,
-  "notes": "BUFFY 1.2.15: better screen reading. read_screen now reads the visible buttons, fields, links, tabs and menu items of the window you are on, with their center positions. When window text is short, Windows OCR reads a screenshot on this PC before the vision AI is used. screen_look returns OCR text with the vision answer and keeps the text if vision fails. Screenshots sent to the vision AI are shrunk to 1280 pixels. Short screen questions such as What is on my screen? go straight to the screen reader with your permission, so a small local model cannot skip the tool. Screen words stay out of the activity log. The app targets Windows 10 2004 or newer. Core tests: 353; Windows tests: 11.",
-  "publishedAt": "2026-12-28T19:30:55Z"
+  "version": "1.2.16",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.16/BUFFY-Setup-1.2.16.exe",
+  "sha256": "4bf94a99e3f770923e68550a05cb88e2b0a2e6b361b7a44857138d230d7437f1",
+  "sizeBytes": 77645011,
+  "notes": "BUFFY 1.2.16: self-update. BUFFY now updates itself: it checks the update feed at start and every 6 hours, downloads the new installer in the background, checks its exact size and SHA-256, waits 10 seconds (longer while BUFFY is busy), then installs it silently and opens again on screen. Press Later to stop the automatic download or countdown and wait until the next start. New switch in Settings > UPDATES: Install updates automatically (on by default); old settings keep it on. With the switch off, the banner and Update now work as before. Core tests: 354; Windows tests: 11.",
+  "publishedAt": "2026-12-28T21:02:31Z"
 }
