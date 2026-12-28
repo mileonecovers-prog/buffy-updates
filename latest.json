@@ -1,8 +1,8 @@
 {
-  "version": "1.2.14",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.14/BUFFY-Setup-1.2.14.exe",
-  "sha256": "963d1ea9eafdb26a233334cf6d50bfd63e24a32293b0e01e2a573a09a5f3e37f",
-  "sizeBytes": 71202966,
-  "notes": "BUFFY 1.2.14: PC tools and what we are doing now. 12 new tools: get_pc_status, list_windows, list_installed_apps, focus_window, close_window, read_clipboard, write_clipboard, search_in_files, create_folder, copy_file, move_file and save_screenshot (29 tools in all). BUFFY remembers the titles of windows you had in front recently while screen reading is on and can list open windows. open_app opens Start menu apps too. The built-in work log updates itself in place. If the small local model only promises an action, BUFFY reminds it to call the tool. Core tests: 306; Windows tests: 10.",
-  "publishedAt": "2026-12-28T17:29:55Z"
+  "version": "1.2.15",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.15/BUFFY-Setup-1.2.15.exe",
+  "sha256": "a1db426a95d44283656d6b17c2adf196c479a62dc97a6f1b2c009207967c0cf4",
+  "sizeBytes": 77642234,
+  "notes": "BUFFY 1.2.15: better screen reading. read_screen now reads the visible buttons, fields, links, tabs and menu items of the window you are on, with their center positions. When window text is short, Windows OCR reads a screenshot on this PC before the vision AI is used. screen_look returns OCR text with the vision answer and keeps the text if vision fails. Screenshots sent to the vision AI are shrunk to 1280 pixels. Short screen questions such as What is on my screen? go straight to the screen reader with your permission, so a small local model cannot skip the tool. Screen words stay out of the activity log. The app targets Windows 10 2004 or newer. Core tests: 353; Windows tests: 11.",
+  "publishedAt": "2026-12-28T19:30:55Z"
 }
