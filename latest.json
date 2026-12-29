@@ -1,8 +1,8 @@
 {
-  "version": "1.2.16",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.16/BUFFY-Setup-1.2.16.exe",
-  "sha256": "4bf94a99e3f770923e68550a05cb88e2b0a2e6b361b7a44857138d230d7437f1",
-  "sizeBytes": 77645011,
-  "notes": "BUFFY 1.2.16: self-update. BUFFY now updates itself: it checks the update feed at start and every 6 hours, downloads the new installer in the background, checks its exact size and SHA-256, waits 10 seconds (longer while BUFFY is busy), then installs it silently and opens again on screen. Press Later to stop the automatic download or countdown and wait until the next start. New switch in Settings > UPDATES: Install updates automatically (on by default); old settings keep it on. With the switch off, the banner and Update now work as before. Core tests: 354; Windows tests: 11.",
-  "publishedAt": "2026-12-28T21:02:31Z"
+  "version": "1.2.17",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.17/BUFFY-Setup-1.2.17.exe",
+  "sha256": "4c9da39ca34a8648d6d4be5b2e497b6277f715b365bdb0ca739c979c927e0591",
+  "sizeBytes": 77654520,
+  "notes": "BUFFY 1.2.17: big requests on BUFFY's own local AI. BUFFY now reads local answers as a stream from its built-in engine instead of a fixed time limit, so long requests finish. Local answers can be up to 2048 tokens (was 512). The small 0.8B model uses a 16384-token context window; old chat text and long tool results are cut to fit, and a plain note says if an answer stops at the maximum length. Core tests: 365; Windows tests: 11.",
+  "publishedAt": "2026-12-29T17:04:55Z"
 }
