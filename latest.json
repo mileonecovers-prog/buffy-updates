@@ -1,8 +1,8 @@
 {
-  "version": "1.2.17",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.17/BUFFY-Setup-1.2.17.exe",
-  "sha256": "4c9da39ca34a8648d6d4be5b2e497b6277f715b365bdb0ca739c979c927e0591",
-  "sizeBytes": 77654520,
-  "notes": "BUFFY 1.2.17: big requests on BUFFY's own local AI. BUFFY now reads local answers as a stream from its built-in engine instead of a fixed time limit, so long requests finish. Local answers can be up to 2048 tokens (was 512). The small 0.8B model uses a 16384-token context window; old chat text and long tool results are cut to fit, and a plain note says if an answer stops at the maximum length. Core tests: 365; Windows tests: 11.",
-  "publishedAt": "2026-12-29T17:04:55Z"
+  "version": "1.2.18",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.18/BUFFY-Setup-1.2.18.exe",
+  "sha256": "835cbf24bca64a6cbfc2401339c74b4b8d0c347ab09ea6f30efbed96deb1bbc8",
+  "sizeBytes": 77661517,
+  "notes": "BUFFY 1.2.18: big requests finish by themselves and BUFFY knows what you expect. When a local answer reaches the 2048-token limit, BUFFY continues it on its own (up to 4 parts on the 16K window, 2 parts on the 8K window) and joins the parts into one answer. BUFFY saves clear standing expectations (what I want is that BUFFY ..., from now on ..., Buffy should ..., Always ..., Never ...) to memory, puts them in every reply, and shows them in Memory with an EXPECTATION tag; questions, one-time requests, complaints and wishes that conflict with its rules are not saved. BUFFY keeps your recent requests and can search older ones. Core tests: 400; Windows tests: 11.",
+  "publishedAt": "2026-12-30T04:03:22Z"
 }
