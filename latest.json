@@ -1,8 +1,8 @@
 {
-  "version": "1.2.19",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.19/BUFFY-Setup-1.2.19.exe",
-  "sha256": "5cdaf62a28966f3a6cd2d77c09eb87e03223334a6e5623d094de527090b75dbd",
-  "sizeBytes": 77662963,
-  "notes": "BUFFY 1.2.19 makes local AI replies faster: the long start of the system prompt stays the same between turns and only a short Context block at its end changes, so the built-in engine reuses its cached prompt (follow-up replies about 9-14 s instead of 54 s on the 2-core test PC; cold prompt about 3,230 tokens instead of 4,563). Tool descriptions are shorter, a continued big answer keeps its tools, and old chat messages are capped at 1,800 characters. The real local AI test passed: open_app, read_text_file, screen question, vision and fast commands correct. Core tests: 407; Windows tests: 11.",
-  "publishedAt": "2026-12-31T01:14:38Z"
+  "version": "1.2.20",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.20/BUFFY-Setup-1.2.20.exe",
+  "sha256": "ad657ee4868bb1441edbf385c782706494d9083e646a67e3c1723bddd9e7ff0c",
+  "sizeBytes": 77705160,
+  "notes": "BUFFY 1.2.20 adds new SEO tools: read_web_page reads a public page and reports on-page SEO facts; search_web finds a website in the top 10 web results (Bing or Google, no key needed); get_seo_analytics reads Google Analytics 4 and Search Console data for the last 28 days with your own service account key (read-only Viewer access; not run live without a real key); analyze_image describes an image and reads its text; analyze_video reads YouTube and public video page details and captions. Business now shows SEO facts for the home page and extra pages, more websites can be checked (up to 10), daily reports include a Search Console and GA4 section and can save into your allowed folder. Web requests on these tools block local and private network addresses. Tests: 425 Core, 11 Windows, real local AI and installer checks passed. Google Analytics, Search Console and Google search need your own credentials to test live.",
+  "publishedAt": "2026-12-31T03:36:52Z"
 }
