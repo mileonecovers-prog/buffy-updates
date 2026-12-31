@@ -1,8 +1,8 @@
 {
-  "version": "1.2.18",
-  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.18/BUFFY-Setup-1.2.18.exe",
-  "sha256": "835cbf24bca64a6cbfc2401339c74b4b8d0c347ab09ea6f30efbed96deb1bbc8",
-  "sizeBytes": 77661517,
-  "notes": "BUFFY 1.2.18: big requests finish by themselves and BUFFY knows what you expect. When a local answer reaches the 2048-token limit, BUFFY continues it on its own (up to 4 parts on the 16K window, 2 parts on the 8K window) and joins the parts into one answer. BUFFY saves clear standing expectations (what I want is that BUFFY ..., from now on ..., Buffy should ..., Always ..., Never ...) to memory, puts them in every reply, and shows them in Memory with an EXPECTATION tag; questions, one-time requests, complaints and wishes that conflict with its rules are not saved. BUFFY keeps your recent requests and can search older ones. Core tests: 400; Windows tests: 11.",
-  "publishedAt": "2026-12-30T04:03:22Z"
+  "version": "1.2.19",
+  "installerUrl": "https://github.com/mileonecovers-prog/buffy-updates/releases/download/v1.2.19/BUFFY-Setup-1.2.19.exe",
+  "sha256": "5cdaf62a28966f3a6cd2d77c09eb87e03223334a6e5623d094de527090b75dbd",
+  "sizeBytes": 77662963,
+  "notes": "BUFFY 1.2.19 makes local AI replies faster: the long start of the system prompt stays the same between turns and only a short Context block at its end changes, so the built-in engine reuses its cached prompt (follow-up replies about 9-14 s instead of 54 s on the 2-core test PC; cold prompt about 3,230 tokens instead of 4,563). Tool descriptions are shorter, a continued big answer keeps its tools, and old chat messages are capped at 1,800 characters. The real local AI test passed: open_app, read_text_file, screen question, vision and fast commands correct. Core tests: 407; Windows tests: 11.",
+  "publishedAt": "2026-12-31T01:14:38Z"
 }
